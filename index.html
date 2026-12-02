@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b25">
+  <meta name="description" content="Portfolio of Vishnu Shankar Upadhyay — computer science student interested in technical projects, product operations, and documentation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600&family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Vishnu Shankar Upadhyay — Project & Product Portfolio</title>
+  <style>
+    :root{--ink:#15232d;--muted:#61717b;--paper:#f5f5ef;--card:#fffefa;--line:#dce1d9;--green:#c8f169;--deep:#101b25;--serif:'Roboto Slab',Georgia,serif;--sans:'Roboto',Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}a{color:inherit}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.15)}
+    .hero{background:var(--deep);color:#f7f8f1;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:530px;height:530px;border:1px solid rgba(200,241,105,.18);border-radius:50%;right:-130px;top:110px;box-shadow:0 0 0 60px rgba(200,241,105,.025),0 0 0 120px rgba(200,241,105,.025);pointer-events:none}.brand{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}.brand span{color:var(--green)}nav{display:flex;gap:30px;font-size:13px;color:#c6d0d0}nav a{text-decoration:none}nav a:hover{color:var(--green)}.hero-main{position:relative;z-index:1;padding:72px 0 74px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:50px;align-items:center}.hero-copy{max-width:700px}.hero-portrait{width:300px;height:300px;object-fit:cover;object-position:center 35%;border-radius:50%;border:1px solid rgba(200,241,105,.45);box-shadow:0 18px 55px rgba(0,0,0,.24)}.eyebrow,.label{font-size:11px;font-weight:750;letter-spacing:.16em;text-transform:uppercase}.eyebrow{color:var(--green);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--green)}h1{font:400 clamp(52px,7vw,84px)/.99 var(--serif);letter-spacing:-.055em;margin:23px 0 25px;max-width:790px}.hero p{font-size:18px;color:#c4cece;max-width:605px;margin:0}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}.button{display:inline-flex;align-items:center;gap:11px;text-decoration:none;padding:12px 17px;border:1px solid #53616a;border-radius:4px;font-size:13px;font-weight:650;transition:.2s}.button.primary{background:var(--green);color:var(--deep);border-color:var(--green)}.button:hover{transform:translateY(-2px)}.button svg{width:15px;height:15px}.hero-foot{display:flex;gap:25px;align-items:center;margin-top:0;padding-bottom:38px;color:#a6b3b6;font-size:12px}.hero-foot span+span:before{content:"·";color:var(--green);margin-right:25px}
+    main{padding:77px 0}.section{padding:0 0 84px}.section-head{display:grid;grid-template-columns:190px 1fr;gap:28px;margin-bottom:30px}.label{color:#71833c;padding-top:8px}.section-head h2{font:400 clamp(34px,4vw,49px)/1.1 var(--serif);letter-spacing:-.035em;margin:0}.intro{color:var(--muted);max-width:620px;margin:13px 0 0}.about-grid{display:grid;grid-template-columns:190px 1fr;gap:28px}.about-aside{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}.about-copy{border-top:1px solid var(--line);padding-top:18px;max-width:760px;font:20px/1.65 var(--serif)}.about-copy p{margin:0 0 16px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:29px}.stat{border:1px solid var(--line);background:rgba(255,255,255,.38);padding:18px}.stat b{display:block;font:24px var(--serif);margin-bottom:3px}.stat span{font-size:12px;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{background:var(--card);border:1px solid var(--line);padding:27px;min-height:310px;display:flex;flex-direction:column}.project-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}.project-mark{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#edf3dc;color:#596e2b;font:17px var(--serif)}.project h3{font:32px/1.1 var(--serif);letter-spacing:-.03em;margin:26px 0 10px}.project p{font-size:14px;color:var(--muted);margin:0 0 20px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font-size:11px;background:#f0f1eb;padding:5px 9px;border-radius:2px;color:#47555a}.project-note{border-left:2px solid var(--green);padding-left:12px;font-size:12px;color:#647178;margin-top:20px}
+    .timeline{border-top:1px solid var(--line)}.edu-row{display:grid;grid-template-columns:190px 1fr auto;gap:28px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}.edu-date{font-size:12px;color:var(--muted);padding-top:4px}.edu-row h3{font-size:16px;margin:0;font-weight:700}.edu-row p{font-size:13px;color:var(--muted);margin:3px 0 0}.edu-place{font-size:12px;color:var(--muted);text-align:right}.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.skill{padding:20px 22px;background:var(--card);border:1px solid var(--line)}.skill h3{font-size:13px;margin:0 0 8px}.skill p{font-size:13px;color:var(--muted);margin:0}
+    .highlights{display:grid;grid-template-columns:1fr 1fr;gap:10px}.highlight{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);padding:17px}.bullet{color:#82983c;font-size:18px;line-height:1}.highlight p{font-size:13px;margin:0}.cert-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cert{border-top:1px solid var(--line);padding:15px 0}.cert strong{font-size:14px;display:block}.cert span{color:var(--muted);font-size:12px}
+    .contact{background:#e8eddf;padding:43px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{font:400 36px/1.1 var(--serif);margin:0 0 8px;letter-spacing:-.03em}.contact p{margin:0;font-size:13px;color:var(--muted)}.contact .button{border-color:var(--ink);white-space:nowrap}.footer{padding:30px 0 40px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px}.footer-links{display:flex;gap:18px}.footer a:hover{color:var(--ink)}
+    @media(max-width:720px){.wrap{width:min(100% - 34px,560px)}.topbar{height:66px}nav{gap:15px}nav a:nth-child(2),nav a:nth-child(3){display:none}.hero-main{padding:50px 0 30px;grid-template-columns:1fr;gap:25px}.hero-portrait{width:150px;height:150px;object-position:center 35%;border-radius:50%}.hero:after{right:-340px;top:260px}.hero p{font-size:16px}.hero-foot{gap:12px;flex-wrap:wrap;padding-bottom:35px}.hero-foot span+span:before{margin-right:12px}main{padding:57px 0}.section{padding-bottom:62px}.section-head,.about-grid{grid-template-columns:1fr;gap:12px}.section-head{margin-bottom:22px}.about-aside{border:0;padding:0}.about-copy{font-size:18px}.stats{gap:8px}.stat{padding:13px}.stat b{font-size:20px}.projects,.skills-grid,.highlights,.cert-list{grid-template-columns:1fr}.project{min-height:280px;padding:22px}.edu-row{grid-template-columns:1fr auto;gap:3px 12px}.edu-date{grid-column:1/-1}.edu-place{grid-column:2;grid-row:2}.edu-row p{max-width:230px}.contact{padding:27px;align-items:flex-start;flex-direction:column}.footer{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="wrap">
+      <div class="topbar">
+        <a class="brand" href="#top" aria-label="Vishnu Shankar Upadhyay home">VSU<span>.</span></a>
+        <nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+      </div>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <div class="eyebrow">Computer Science · Project &amp; Product</div>
+          <h1>Vishnu Shankar<br>Upadhyay</h1>
+          <p>Turning early ideas into clear workflows, thoughtful requirements, and practical digital experiences.</p>
+          <div class="hero-actions">
+          <a class="button primary" href="https://drive.google.com/drive/folders/1X6cUbmqZIUzI4dI_sE1LLCbN5o6bv9xv?usp=sharing" target="_blank" rel="noopener noreferrer">Resume <span aria-hidden="true">↗</span></a>
+          <a class="button" href="mailto:vishnushankaarupadhyay23@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <img class="hero-portrait" src="profile.jpeg" alt="Portrait of Vishnu Shankar Upadhyay">
+      </div>
+      <div class="hero-foot"><span>Ara, Bihar, India</span><span>B.Tech · 2023–2027</span><span>Open to project coordination &amp; product operations</span></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="section" id="about">
+      <div class="section-head"><div class="label">01 / About</div><div><h2>Bridging ideas and execution.</h2><p class="intro">A computer science student building the habits and skills to help technical teams move from a broad idea to a well-planned project.</p></div></div>
+      <div class="about-grid"><div class="about-aside">Interested in project coordination, product operations, and technical documentation.</div><div class="about-copy"><p>I enjoy structuring work: clarifying requirements, mapping user flows, researching possible tools, and breaking implementation into manageable stages.</p><p>My experience spans early-stage web projects and a computer vision project, alongside communication and leadership through debate, MUN, and a campus literary society.</p><div class="stats"><div class="stat"><b>3+</b><span>Hackathon finalist appearances</span></div><div class="stat"><b>2024</b><span>Smart India Hackathon finalist</span></div><div class="stat"><b>3</b><span>Spoken languages</span></div></div></div></div>
+    </section>
+    <section class="section" id="work">
+      <div class="section-head"><div class="label">02 / Selected work</div><div><h2>Projects with a plan.</h2><p class="intro">A mix of applied computer vision and project planning, shaped by curiosity about how useful tools are designed and built.</p></div></div>
+      <div class="projects">
+        <article class="project"><div class="project-top"><span>Computer vision · 2024</span><span class="project-mark" aria-hidden="true">01</span></div><h3>VISUM</h3><p>Contributed the body pose detection component to a driver drowsiness detection system, using pose tracking and machine learning.</p><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">MediaPipe</span><span class="tag">Machine Learning</span></div><div class="project-note">Focus: pose tracking component</div></article>
+        <article class="project"><div class="project-top"><span>Web · Planning · 2025</span><span class="project-mark" aria-hidden="true">02</span></div><h3>Forest Fire Prediction &amp; Management</h3><p>Defined workflows, feature modules, user flows, and implementation stages; researched technology options and built foundational web pages.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">UX fundamentals</span><span class="tag">Documentation</span></div><div class="project-note">Focus: requirements, planning, and interface structure</div></article>
+      </div>
+    </section>
+    <section class="section" id="education">
+      <div class="section-head"><div class="label">03 / Education</div><div><h2>Learning the foundations.</h2><p class="intro">Computer science coursework with a growing focus on planning and delivering technical work.</p></div></div>
+      <div class="timeline">
+        <div class="edu-row"><div class="edu-date">2023 — 2027</div><div><h3>Bachelor of Technology, Computer Science &amp; Engineering</h3><p>Roorkee Institute of Technology</p></div><div class="edu-place">Roorkee, Uttarakhand</div></div>
+        <div class="edu-row"><div class="edu-date">2022</div><div><h3>Senior Secondary · Class XII</h3><p>Delhi Model Public School</p></div><div class="edu-place">Ara, Bihar</div></div>
+        <div class="edu-row"><div class="edu-date">2020</div><div><h3>Secondary · Class X</h3><p>DAV Public School</p></div><div class="edu-place">Ara, Bihar</div></div>
+      </div>
+        <div style="margin-top:22px" class="skills-grid">
+        <div class="skill"><h3>Relevant coursework</h3><p>Operating Systems · DBMS · Computer Networks · Computer Architecture · Data Structures &amp; Algorithms · Design &amp; Analysis of Algorithms · Compiler Design</p></div>
+        <div class="skill"><h3>Languages</h3><p>C · Java · Python · HTML · CSS</p></div>
+      </div>
+    </section>
+    <section class="section" id="skills">
+      <div class="section-head"><div class="label">04 / Capabilities</div><div><h2>Technical curiosity, organized thinking.</h2><p class="intro">A foundation in programming and computer vision, complemented by practical product and project skills.</p></div></div>
+      <div class="skills-grid">
+        <div class="skill"><h3>Libraries &amp; machine learning</h3><p>OpenCV · MediaPipe · Machine learning foundations</p></div>
+        <div class="skill"><h3>Product &amp; UX</h3><p>User flows · Requirement analysis · Feature planning · Wireframing · User-centered design</p></div>
+        <div class="skill"><h3>Project &amp; documentation</h3><p>Workflow planning · Task breakdown · Process documentation · Technical documentation</p></div>
+        <div class="skill"><h3>Additional strengths</h3><p>Research · Content writing · Communication · Creative thinking</p></div>
+      </div>
+    </section>
+    <section class="section" id="highlights">
+      <div class="section-head"><div class="label">05 / Highlights</div><div><h2>Beyond the classroom.</h2><p class="intro">Leadership, speaking, and community involvement alongside technical study.</p></div></div>
+      <div class="highlights">
+        <div class="highlight"><span class="bullet">✳</span><p>Founder, Literary Society — Roorkee Institute of Technology</p></div>
+        <div class="highlight"><span class="bullet">✳</span><p>Finalist, Smart India Hackathon 2024</p></div>
+        <div class="highlight"><span class="bullet">✳</span><p>Finalist in 3+ hackathons</p></div>
+        <div class="highlight"><span class="bullet">✳</span><p>Best Speaker, Parliamentary Debate</p></div>
+        <div class="highlight"><span class="bullet">✳</span><p>Best Speaker at multiple Model United Nations conferences</p></div>
+        <div class="highlight"><span class="bullet">✳</span><p>Volunteer, Build With AI bootcamp</p></div>
+      </div>
+    </section>
+    <section class="section" id="certifications">
+      <div class="section-head"><div class="label">06 / Certifications</div><div><h2>Training &amp; languages.</h2></div></div>
+      <div class="cert-list"><div class="cert"><strong>Java Winter Training Bootcamp</strong><span>Roorkee Institute of Technology · 2024</span></div><div class="cert"><strong>C++ and Python Training</strong><span>IIT Bombay · 2025</span></div><div class="cert"><strong>Spoken languages</strong><span>Hindi · English · Bhojpuri</span></div></div>
+    </section>
+    <section class="contact" id="contact"><div><h2>Let’s make good work happen.</h2><p>Reach out about project coordination, product operations, or technical documentation opportunities.</p></div><a class="button" href="mailto:vishnushankaarupadhyay23@gmail.com">Email Vishnu <span aria-hidden="true">↗</span></a></section>
+    <footer class="footer"><span>© <span id="year">2026</span> Vishnu Shankar Upadhyay · Ara, Bihar, India</span><div class="footer-links"><a href="https://linkedin.com/in/vishnu-shankar-upadhyay-6877932a2" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/astrobot344" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://drive.google.com/drive/folders/1X6cUbmqZIUzI4dI_sE1LLCbN5o6bv9xv?usp=sharing" target="_blank" rel="noopener noreferrer">Resume ↗</a></div></footer>
+  </main>
+</body>
+</html>
